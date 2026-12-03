@@ -33,7 +33,6 @@ export const Cronograma = () => {
                         <p>Belo Horizonte, MG. Espaço a confirmar — atualizar com o campus anfitrião da edição.</p>
                     </div>
                     <div className={styles.local_do_evento_imagem}>
-                        <img src="" alt="Foto do local do evento" />
                     </div>
                 </div>
             </div>
