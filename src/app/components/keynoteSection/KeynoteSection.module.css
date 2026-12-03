@@ -1,0 +1,94 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: clamp(40px, 6vw, 72px) clamp(16px, 4vw, 40px);
+    gap: 28px;
+    background: #ffeed9;
+}
+
+.itens {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 30px;
+    max-width: var(--itens-max-width);
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: var(--itens-max-width);
+
+    & h3 {
+        text-align: start;
+        font-family: 'Archivo', sans-serif;
+        font-size: clamp(28px, 3.4vw, 40px);
+        font-weight: 800;
+        font-stretch: 112%;
+        color: #0f3438;
+        text-transform: uppercase;
+    }
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: var(--itens-max-width);
+
+    @media (max-width: 440px) {
+        grid-template-columns: repeat(auto-fit, minmax(90%, 1fr));
+    }
+}
+
+.keynoteCard {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+    background: #fdfbf8;
+    border-radius: 16px;
+    box-shadow: 0 2px 0 2px #f0d9b6;
+
+    @media (max-width: 440px) {
+        padding: 12px;
+    }
+
+    & .imageMock {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    & img {
+        width: 100%;
+        border-radius: 12px;
+        object-fit: cover;
+
+        @media (max-width: 1200px) {
+            height: 300px;
+        }
+    }
+
+    & h4 {
+        font-family: 'Archivo', sans-serif;
+        font-size: 22px;
+        font-weight: 800;
+        font-stretch: 112%;
+        color: #820525;
+    }
+
+    & p {
+        font-size: 17px;
+        line-height: 1.55;
+        color: #1d3236;
+    }
+}

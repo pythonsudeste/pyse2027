@@ -1,4 +1,9 @@
-import { Hero , SobreOEvento , Cronograma } from "./components";
+import { 
+  Hero,
+  SobreOEvento,
+  Cronograma,
+  KeynoteSection
+} from "./components";
 
 export default function Home() {
   return (
@@ -6,6 +11,7 @@ export default function Home() {
       <Hero />
       <SobreOEvento />
       <Cronograma />
+      <KeynoteSection />
     </div>
   );
 }
