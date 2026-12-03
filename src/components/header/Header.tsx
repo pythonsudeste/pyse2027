@@ -1,6 +1,6 @@
 import styles from './Header.module.css';
 import Link from 'next/link';
-import logoImg from './snake_de_bone.png';
+import logoImg from '../assets/snake_de_bone.png';
 import { navLinks } from './navLinks';
 import { LINK_DE_INSCRICAO } from '@/config/ExternalLinks';
 import { NewImage } from '@/feature/NewImage';
@@ -15,8 +15,8 @@ export const Header = () => {
                 <NewImage
                     src={logoImg}
                     alt='Logo da PYSE'
-                    width={62}
-                    height={62}
+                    width={"62px"}
+                    height={"62px"}
                 />
                 <span className={styles.logo_texto}>
                     <strong>

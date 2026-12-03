@@ -1,5 +1,5 @@
-import { Header } from "@/components/header/Header";
 import { Archivo, Inter } from 'next/font/google';import './globals.css';
+import { Footer , Header } from "@/components";
 
 export const metadata = {
     title: 'Python Sudeste 2027',
@@ -30,6 +30,7 @@ export default function RootLayout({
             <body>
                 <Header/>
                 {children}
+                <Footer/>
             </body>
         </html>
     );
