@@ -4,13 +4,13 @@ import { CSSProperties } from 'react';
 type NewImageProps = {
     src : StaticImageData
     alt : string
-    width : string
-    height : string
+    width? : string
+    height? : string
     objectFit? : CSSProperties['objectFit']
 }
 
 export const NewImage = (
-    {src, alt, width, height, objectFit = 'fill' } : NewImageProps
+    {src, alt, width, height, objectFit } : NewImageProps
 ) => {
     return (
         <Image

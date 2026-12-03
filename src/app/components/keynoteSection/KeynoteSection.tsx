@@ -1,4 +1,7 @@
+import { NewImage } from "@/feature/NewImage";
 import styles from "./KeynoteSection.module.css";
+import { StaticImageData } from "next/image";
+import cat from "./gato-alegre-a-divertir-se_23-2151082399.avif";
 
 export const KeynoteSection = () => {
     return (
@@ -11,12 +14,12 @@ export const KeynoteSection = () => {
                     <Card
                         name="Gato palestrante"
                         bio="Gato que palestra palestras palestradas enquanto palestra sobre palestras ainda nao palestradas para palestra na hora de fazer uma palestra sobre palestras palestradas e não palestradas"
-                        src="https://img.magnific.com/fotos-gratis/gato-alegre-a-divertir-se_23-2151082399.jpg?semt=ais_hybrid&w=740&q=80"
+                        src={cat}
                     />
                     <Card
                         name="Gato palestrante"
                         bio="Gato que palestra palestras palestradas enquanto palestra sobre palestras ainda nao palestradas para palestra na hora de fazer uma palestra sobre palestras palestradas e não palestradas"
-                        src="https://img.magnific.com/fotos-gratis/gato-alegre-a-divertir-se_23-2151082399.jpg?semt=ais_hybrid&w=740&q=80"
+                        src={cat}
                     />
                 </div>
             </div>
@@ -25,7 +28,7 @@ export const KeynoteSection = () => {
 }
 
 type CardProps = {
-    src : string,
+    src : StaticImageData,
     name : string,
     bio : string
 }
@@ -35,7 +38,10 @@ const Card = (
 ) => {
     return (
         <div className={styles.keynoteCard}>
-            <img src={src} alt={name} />
+            <NewImage
+                src={src}
+                alt={name}
+            />
             <h4>{name}</h4>
             <p>{bio}</p>
         </div>

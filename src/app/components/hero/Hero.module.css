@@ -99,12 +99,14 @@
 .banner_foto {
     width: 50%;
     height: 500px;
-    /* min-width: 500px; */
-    border-radius: 24px;
     display: flex;
 
     @media(max-width: 1020px) {
         width: 90%;
+    }
+
+    & img {
+        border-radius: 12px;
     }
 }
 
